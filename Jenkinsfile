@@ -7,7 +7,7 @@
 autorePipeline(
     appName: 'tes-initt',
     appPort: 8000,
-    deployPort: 8300,
+    deployPort: 8325,
     deployName: 'tes-initt-staging',
     releaseEnvironment: 'staging',
     healthPath: '/health'
