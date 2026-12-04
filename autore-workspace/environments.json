@@ -1,0 +1,13 @@
+{
+  "tes-initt": {
+    "production": {
+      "container_port": 8000,
+      "deploy_port": 8301,
+      "target": "127.0.0.1:8301"
+    },
+    "staging": {
+      "deploy_port": 8300,
+      "target": "vps-staging"
+    }
+  }
+}
